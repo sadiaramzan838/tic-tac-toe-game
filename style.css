@@ -68,9 +68,7 @@ body {
   margin-top: 30px;
 }
 
-/* ---------------------- */
-/*     MOBILE FIXES       */
-/* ---------------------- */
+
 @media (max-width: 480px) {
   .game {
     width: 90vmin;
